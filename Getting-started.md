@@ -150,6 +150,8 @@ Boundary data can also be a function `f(X, n)`, where `n` holds the outer unit n
 
 ## Next steps
 
+The [Features](Features) page gives an overview of everything ofempy can do, with a detailed page for each area.
+
 The [examples folder](https://github.com/Myromax/oFEMpy/tree/main/examples) holds ports of all oFEM examples. Good starting points:
 
 * [H1/Static/Capacitor2D](https://github.com/Myromax/oFEMpy/tree/main/examples/H1/Static/Capacitor2D): `tutorial.py` explains each step of a 2D capacitor simulation
